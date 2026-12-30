@@ -11,7 +11,7 @@
 
 <br/>
 
-<img src="assets/demo.gif" width="100%" alt="KnowCap split-screen demo: joint LLM and document selection on Bazett QTc and 3-benchmark CPU reproduction"/>
+<img src="assets/demo.gif" width="100%" alt="Animation: the same formula takes Gemma-2-27B from 100% to 1% correct and Llama-3.1-8B from 8.5% to 94.5%. Model first picks Gemma and then adds the formula; KnowCap chooses the model and the formula together, at 4.1x lower cost. Across budgets on 2,200 medical calculation questions, KnowCap is 19.6 points higher on average."/>
 
 </div>
 
